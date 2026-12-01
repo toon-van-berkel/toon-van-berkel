@@ -14,7 +14,7 @@ I enjoy the overlap between **design, logic and experimentation**. Most of my pr
 
 <img src="./assets/heading-activity.svg" width="100%" alt="GitHub activity — live metrics" />
 
-<img height="170" src="[https://streak-stats.demolab.com/?user=toon-van-berkel&theme=tokyonight&hide_border=true](https://camo.githubusercontent.com/d8b3873e00958e4664b9e4c1d3a1b9644974c9ce84e794596b7ebc773ae83c30/68747470733a2f2f73747265616b2d73746174732e64656d6f6c61622e636f6d2f3f757365723d746f6f6e2d76616e2d6265726b656c267468656d653d746f6b796f6e6967687426686964655f626f726465723d74727565)" alt="GitHub Streak" />
+<img height="170" src="https://camo.githubusercontent.com/d8b3873e00958e4664b9e4c1d3a1b9644974c9ce84e794596b7ebc773ae83c30/68747470733a2f2f73747265616b2d73746174732e64656d6f6c61622e636f6d2f3f757365723d746f6f6e2d76616e2d6265726b656c267468656d653d746f6b796f6e6967687426686964655f626f726465723d74727565" alt="GitHub Streak" />
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=toon-van-berkel&show_icons=true&show=reviews&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
 <img src="./assets/heading-history.svg" width="100%" alt="Animated contribution history" />
