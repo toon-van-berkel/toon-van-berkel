@@ -880,40 +880,40 @@
       
     <g class="footer-group">
       <!-- Spectrum Bar -->
-      <rect x="32.0" y="502" width="281.7" height="6" rx="2" fill="#3178c6" /><rect x="315.2" y="502" width="105.3" height="6" rx="2" fill="#ff3e00" /><rect x="422.1" y="502" width="92.0" height="6" rx="2" fill="#4F5D95" /><rect x="515.5" y="502" width="88.6" height="6" rx="2" fill="#427819" /><rect x="605.6" y="502" width="81.9" height="6" rx="2" fill="#e34c26" />
+      <rect x="32.0" y="502" width="277.6" height="6" rx="2" fill="#3178c6" /><rect x="311.1" y="502" width="104.5" height="6" rx="2" fill="#ff3e00" /><rect x="417.1" y="502" width="91.1" height="6" rx="2" fill="#4F5D95" /><rect x="509.7" y="502" width="87.8" height="6" rx="2" fill="#427819" /><rect x="599.0" y="502" width="80.3" height="6" rx="2" fill="#e34c26" />
 
       <!-- Legend Items -->
       
         <g transform="translate(32.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#3178c6" />
-          <text x="14" y="8" class="legend-text">TypeScript <tspan class="legend-pct">33.7%</tspan></text>
+          <text x="14" y="8" class="legend-text">TypeScript <tspan class="legend-pct">33.2%</tspan></text>
         </g>
       
         <g transform="translate(157.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#ff3e00" />
-          <text x="14" y="8" class="legend-text">Svelte <tspan class="legend-pct">12.6%</tspan></text>
+          <text x="14" y="8" class="legend-text">Svelte <tspan class="legend-pct">12.5%</tspan></text>
         </g>
       
         <g transform="translate(250.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#4F5D95" />
-          <text x="14" y="8" class="legend-text">PHP <tspan class="legend-pct">11%</tspan></text>
+          <text x="14" y="8" class="legend-text">PHP <tspan class="legend-pct">10.9%</tspan></text>
         </g>
       
         <g transform="translate(340.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#427819" />
-          <text x="14" y="8" class="legend-text">Makefile <tspan class="legend-pct">10.6%</tspan></text>
+          <text x="14" y="8" class="legend-text">Makefile <tspan class="legend-pct">10.5%</tspan></text>
         </g>
       
         <g transform="translate(449.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#e34c26" />
-          <text x="14" y="8" class="legend-text">HTML <tspan class="legend-pct">9.8%</tspan></text>
+          <text x="14" y="8" class="legend-text">HTML <tspan class="legend-pct">9.6%</tspan></text>
         </g>
       
 
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-02
+          ✦ github-profile-orbit • 2026-12-04
         </text>
       </g>
     </g>
