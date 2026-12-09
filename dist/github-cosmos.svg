@@ -366,7 +366,7 @@
         <!-- Stars Pill -->
         <rect x="0" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="40" y="16" text-anchor="middle" class="metric-label">STARS</text>
-        <text x="40" y="30" text-anchor="middle" class="metric-val">★ 196</text>
+        <text x="40" y="30" text-anchor="middle" class="metric-val">★ 197</text>
 
         <!-- Commits Pill -->
         <rect x="88" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
@@ -521,7 +521,7 @@
                 <line
                   x1="382.19"
                   y1="331.25"
-                  x2="351.3"
+                  x2="351.6"
                   y2="470"
                   stroke="#ff3e00"
                   stroke-width="0.8"
@@ -593,23 +593,23 @@
               text-anchor="start"
               class="repo-sub"
             >
-              ★ 126 • Python
+              ★ 127 • Python
             </text>
           </g>
         </g>
       
         <g class="">
           <g transform="translate(382.19, 331.25)">
-            <circle cx="0" cy="0" r="18.6" fill="none" stroke="#ff3e00" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+            <circle cx="0" cy="0" r="18" fill="none" stroke="#ff3e00" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
-            <circle cx="0" cy="0" r="14.6" fill="#ff3e00" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="12.6" fill="#ff3e00" />
-            <circle cx="0" cy="0" r="4.409999999999999" fill="#FFFFFF" opacity="0.6" />
+            <circle cx="0" cy="0" r="14" fill="#ff3e00" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="12" fill="#ff3e00" />
+            <circle cx="0" cy="0" r="4.199999999999999" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(366.6, 348.1)">
+          <g transform="translate(367.0, 347.7)">
             <text
               x="0"
               y="0"
@@ -630,7 +630,7 @@
         </g>
       
         <g class="">
-          <g transform="translate(444, 202.2)">
+          <g transform="translate(443.7, 202.3)">
             <circle cx="0" cy="0" r="17.3" fill="none" stroke="#3178c6" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
@@ -640,7 +640,7 @@
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(442.6, 183.0)">
+          <g transform="translate(442.2, 183.1)">
             <text
               x="0"
               y="0"
@@ -661,17 +661,17 @@
         </g>
       
         <g class="">
-          <g transform="translate(449.9, 415.5)">
-            <circle cx="0" cy="0" r="17.3" fill="none" stroke="#427819" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+          <g transform="translate(449.6, 416)">
+            <circle cx="0" cy="0" r="16.8" fill="none" stroke="#427819" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
-            <circle cx="0" cy="0" r="13.3" fill="#427819" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="11.3" fill="#427819" />
-            <circle cx="0" cy="0" r="3.955" fill="#FFFFFF" opacity="0.6" />
+            <circle cx="0" cy="0" r="12.8" fill="#427819" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="10.8" fill="#427819" />
+            <circle cx="0" cy="0" r="3.78" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(449.9, 438.8)">
+          <g transform="translate(449.5, 438.8)">
             <text
               x="0"
               y="0"
@@ -692,17 +692,17 @@
         </g>
       
         <g class="">
-          <g transform="translate(345.5, 147.7)">
-            <circle cx="0" cy="0" r="17.3" fill="none" stroke="#f1e05a" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+          <g transform="translate(345.7, 148.3)">
+            <circle cx="0" cy="0" r="16.8" fill="none" stroke="#f1e05a" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
-            <circle cx="0" cy="0" r="13.3" fill="#f1e05a" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="11.3" fill="#f1e05a" />
-            <circle cx="0" cy="0" r="3.955" fill="#FFFFFF" opacity="0.6" />
+            <circle cx="0" cy="0" r="12.8" fill="#f1e05a" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="10.8" fill="#f1e05a" />
+            <circle cx="0" cy="0" r="3.78" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(334.2, 132.3)">
+          <g transform="translate(334.6, 133.3)">
             <text
               x="0"
               y="0"
@@ -754,7 +754,7 @@
         </g>
       
         <g class="">
-          <g transform="translate(351.3, 470)">
+          <g transform="translate(351.6, 470)">
             <circle cx="0" cy="0" r="17.3" fill="none" stroke="#ff3e00" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
@@ -764,7 +764,7 @@
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(342.9, 491.2)">
+          <g transform="translate(343.2, 491.3)">
             <text
               x="0"
               y="0"
@@ -817,16 +817,16 @@
       
         <g class="">
           <g transform="translate(505.94, 105)">
-            <circle cx="0" cy="0" r="16.7" fill="none" stroke="#e34c26" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+            <circle cx="0" cy="0" r="16.1" fill="none" stroke="#e34c26" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
-            <circle cx="0" cy="0" r="12.7" fill="#e34c26" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="10.7" fill="#e34c26" />
-            <circle cx="0" cy="0" r="3.7449999999999997" fill="#FFFFFF" opacity="0.6" />
+            <circle cx="0" cy="0" r="12.1" fill="#e34c26" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="10.1" fill="#e34c26" />
+            <circle cx="0" cy="0" r="3.5349999999999997" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(511.3, 87.1)">
+          <g transform="translate(511.1, 87.7)">
             <text
               x="0"
               y="0"
@@ -848,16 +848,16 @@
       
         <g class="">
           <g transform="translate(647.22, 335.94)">
-            <circle cx="0" cy="0" r="16.7" fill="none" stroke="#ff3e00" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+            <circle cx="0" cy="0" r="16.1" fill="none" stroke="#ff3e00" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
-            <circle cx="0" cy="0" r="12.7" fill="#ff3e00" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="10.7" fill="#ff3e00" />
-            <circle cx="0" cy="0" r="3.7449999999999997" fill="#FFFFFF" opacity="0.6" />
+            <circle cx="0" cy="0" r="12.1" fill="#ff3e00" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="10.1" fill="#ff3e00" />
+            <circle cx="0" cy="0" r="3.5349999999999997" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(664.2, 345.8)">
+          <g transform="translate(663.7, 345.6)">
             <text
               x="0"
               y="0"
@@ -913,7 +913,7 @@
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-08
+          ✦ github-profile-orbit • 2026-12-09
         </text>
       </g>
     </g>
