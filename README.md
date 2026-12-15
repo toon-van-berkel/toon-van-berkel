@@ -14,7 +14,7 @@ I enjoy the overlap between **design, logic and experimentation**. Most of my pr
 
 <img src="./assets/heading-activity.svg" width="100%" alt="GitHub activity — live metrics" />
 
-<!-- <img height="170" src="https://streak-stats.demolab.com/?user=toon-van-berkel&theme=tokyonight&hide_border=true" alt="GitHub streaks" /> -->
+<img height="170" src="https://streak-stats.demolab.com/?user=toon-van-berkel&theme=tokyonight&hide_border=true" alt="GitHub streaks" />
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=toon-van-berkel&show_icons=true&show=reviews&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
 <img src="./assets/heading-history.svg" width="100%" alt="Animated contribution history" />
