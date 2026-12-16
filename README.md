@@ -23,28 +23,6 @@ I enjoy the overlap between **design, logic and experimentation**. Most of my pr
 
 </div>
 
-#### FX2 · dark
-
-<p align="center">
-  <a href="https://github.com/Sur1ive/contribution-fx">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/toon-van-berkel/toon-van-berkel/output/contribution-fx-fx2-dark.svg" />
-      <img alt="Animated GitHub contribution graph in FX2 style" src="https://raw.githubusercontent.com/toon-van-berkel/toon-van-berkel/output/contribution-fx-fx2.svg" />
-    </picture>
-  </a>
-</p>
-
-#### Circuit
-
-<p align="center">
-  <a href="https://github.com/Sur1ive/contribution-fx">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/toon-van-berkel/toon-van-berkel/output/contribution-fx-circuit-dark.svg" />
-      <img alt="Animated GitHub contribution graph in circuit style" src="https://raw.githubusercontent.com/toon-van-berkel/toon-van-berkel/output/contribution-fx-circuit.svg" />
-    </picture>
-  </a>
-</p>
-
 <div align="center">
 
 <img src="./assets/heading-cosmos.svg" width="100%" alt="Software cosmos" />
