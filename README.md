@@ -12,22 +12,7 @@ I enjoy the overlap between **design, logic and experimentation**. Most of my pr
 
 <div align="center">
 
-<img src="./assets/heading-activity.svg" width="100%" alt="GitHub activity — live metrics" />
-
-<!-- <img height="170" src="https://streak-stats.demolab.com/?user=toon-van-berkel&theme=tokyonight&hide_border=true" alt="GitHub streaks" /> -->
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=toon-van-berkel&show_icons=true&show=reviews&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-
-<img src="./assets/heading-history.svg" width="100%" alt="Animated contribution history" />
-
-<sub>Auto-updated daily with <a href="https://github.com/Sur1ive/contribution-fx">Contribution FX</a>.</sub>
-
-</div>
-
-<div align="center">
-
 <img src="./assets/heading-cosmos.svg" width="100%" alt="Software cosmos" />
-
-<sub>Generated with <a href="https://github.com/NiconiKimg/github-profile-orbit">GitHub Profile Orbit</a>.</sub>
 
 </div>
 
