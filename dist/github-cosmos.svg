@@ -366,7 +366,7 @@
         <!-- Stars Pill -->
         <rect x="0" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="40" y="16" text-anchor="middle" class="metric-label">STARS</text>
-        <text x="40" y="30" text-anchor="middle" class="metric-val">★ 211</text>
+        <text x="40" y="30" text-anchor="middle" class="metric-val">★ 213</text>
 
         <!-- Commits Pill -->
         <rect x="88" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
@@ -569,16 +569,16 @@
       <g class="planet-nodes">
         <g class="">
           <g transform="translate(528.29, 313.1)">
-            <circle cx="0" cy="0" r="25" fill="none" stroke="#3572A5" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+            <circle cx="0" cy="0" r="24.3" fill="none" stroke="#3572A5" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
-            <circle cx="0" cy="0" r="21" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="19" fill="#3572A5" />
-            <circle cx="0" cy="0" r="6.6499999999999995" fill="#FFFFFF" opacity="0.6" />
+            <circle cx="0" cy="0" r="20.3" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="18.3" fill="#3572A5" />
+            <circle cx="0" cy="0" r="6.405" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(552.2, 328.2)">
+          <g transform="translate(551.6, 328.0)">
             <text
               x="0"
               y="0"
@@ -593,7 +593,7 @@
               text-anchor="start"
               class="repo-sub"
             >
-              ★ 141 • Python
+              ★ 143 • Python
             </text>
           </g>
         </g>
@@ -913,7 +913,7 @@
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-15
+          ✦ github-profile-orbit • 2026-12-16
         </text>
       </g>
     </g>
