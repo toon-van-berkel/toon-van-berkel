@@ -366,7 +366,7 @@
         <!-- Stars Pill -->
         <rect x="0" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="40" y="16" text-anchor="middle" class="metric-label">STARS</text>
-        <text x="40" y="30" text-anchor="middle" class="metric-val">★ 216</text>
+        <text x="40" y="30" text-anchor="middle" class="metric-val">★ 217</text>
 
         <!-- Commits Pill -->
         <rect x="88" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
@@ -521,7 +521,7 @@
                 <line
                   x1="382.19"
                   y1="331.25"
-                  x2="351.6"
+                  x2="351.9"
                   y2="470"
                   stroke="#ff3e00"
                   stroke-width="0.8"
@@ -593,7 +593,7 @@
               text-anchor="start"
               class="repo-sub"
             >
-              ★ 146 • Python
+              ★ 147 • Python
             </text>
           </g>
         </g>
@@ -661,7 +661,7 @@
         </g>
       
         <g class="">
-          <g transform="translate(449.6, 416)">
+          <g transform="translate(449.3, 416.6)">
             <circle cx="0" cy="0" r="16.8" fill="none" stroke="#427819" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
@@ -671,7 +671,7 @@
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(449.5, 438.8)">
+          <g transform="translate(449.2, 439.4)">
             <text
               x="0"
               y="0"
@@ -754,17 +754,17 @@
         </g>
       
         <g class="">
-          <g transform="translate(351.6, 470)">
-            <circle cx="0" cy="0" r="17.3" fill="none" stroke="#ff3e00" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+          <g transform="translate(351.9, 470)">
+            <circle cx="0" cy="0" r="16.7" fill="none" stroke="#ff3e00" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
-            <circle cx="0" cy="0" r="13.3" fill="#ff3e00" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="11.3" fill="#ff3e00" />
-            <circle cx="0" cy="0" r="3.955" fill="#FFFFFF" opacity="0.6" />
+            <circle cx="0" cy="0" r="12.7" fill="#ff3e00" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="10.7" fill="#ff3e00" />
+            <circle cx="0" cy="0" r="3.7449999999999997" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(343.2, 491.3)">
+          <g transform="translate(343.8, 490.7)">
             <text
               x="0"
               y="0"
@@ -913,7 +913,7 @@
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-20
+          ✦ github-profile-orbit • 2026-12-21
         </text>
       </g>
     </g>
